@@ -40,10 +40,10 @@ python test_demo.py
 4. Click "Scan" to see duplicate detection and categorization
 
 ### Demo File Structure
-- **Duplicate Files**: `duplicate_file1.txt`, `duplicate_file2.txt`, `another_duplicate.txt` (same content, different names)
-- **Duplicate Folders**: `duplicate_folder1/` and `duplicate_folder2/` (identical content)
-- **Categorized Files**: Organized into Games, Utilities, Office, Development, and Media categories
-- **Expected Results**: 4 duplicate groups and 6 categories
+- **Duplicate Files**: `duplicate_file1.txt`, `duplicate_file2.txt`, `another_duplicate.txt` (same content, different names).
+- **Duplicate Folders**: `duplicate_folder1/` and `duplicate_folder2/` (identical content).
+- **Categorized Files**: Organized into Games, Utilities, Office, Development, and Media categories.
+- **Expected Results**: 4 duplicate groups and 6 categories.
 
 ## Usage
 - Enter the directory path to scan for duplicate applications.
