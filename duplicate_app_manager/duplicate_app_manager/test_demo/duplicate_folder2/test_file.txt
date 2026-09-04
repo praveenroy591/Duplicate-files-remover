@@ -1,2 +1,0 @@
-This is a test file inside duplicate folder 1.
-This folder should be detected as a duplicate of duplicate_folder2. 
