@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duplicate Application Manager</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Duplicate Application Manager</h1>
+            <p class="subtitle">Identify and manage duplicate applications based on content</p>
+        </header>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            <div class="messages">
+                {% for category, message in messages %}
+                    <div class="message {{ category }}">{{ message }}</div>
+                {% endfor %}
+            </div>
+        {% endif %}
+        {% endwith %}
+
+        <section class="scan-section">
+            <form method="POST" action="{{ url_for('index') }}" class="scan-form">
+                <div class="form-group">
+                    <label for="directory">Directory Path to Scan:</label>
+                    <div class="input-group">
+                        <input type="text" id="directory" name="directory" placeholder="Enter full directory path..." required>
+                        <button type="submit" class="btn btn-primary">Scan Directory</button>
+                    </div>
+                </div>
+            </form>
+        </section>
+
+        {% if duplicates %}
+        <section class="duplicates-section">
+            <div class="section-header">
+                <h2>Duplicate Groups Found</h2>
+                <p class="section-subtitle">Select files to remove duplicates</p>
+            </div>
+            
+            <form method="POST" action="{{ url_for('remove_files') }}" class="duplicates-form">
+                <div class="duplicate-groups">
+                    {% for hash, files in duplicates.items() %}
+                    <div class="duplicate-group">
+                        <div class="group-header">
+                            <span class="group-number">Group {{ loop.index }}</span>
+                            <span class="group-count">{{ files|length }} duplicate(s)</span>
+                        </div>
+                        <div class="group-files">
+                            {% for file in files %}
+                            <div class="file-item">
+                                <label class="file-checkbox">
+                                    <input type="checkbox" name="files" value="{{ file }}">
+                                    <span class="checkmark"></span>
+                                </label>
+                                <div class="file-info">
+                                    <span class="file-name">{{ file.split('\\')[-1] }}</span>
+                                    <span class="file-path">{{ file }}</span>
+                                </div>
+                            </div>
+                            {% endfor %}
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-danger">Remove Selected Files</button>
+                </div>
+            </form>
+        </section>
+        {% endif %}
+
+        {% if categorized %}
+        <section class="categories-section">
+            <div class="section-header">
+                <h2>Application Categories</h2>
+                <p class="section-subtitle">Organized by application type</p>
+            </div>
+            
+            <div class="categories-grid">
+                {% for category, apps in categorized.items() %}
+                <div class="category-card">
+                    <div class="category-header">
+                        <h3>{{ category }}</h3>
+                        <span class="category-count">{{ apps|length }}</span>
+                    </div>
+                    <div class="category-content">
+                        {% for app in apps %}
+                        <div class="app-item">
+                            <span class="app-name">{{ app.split('\\')[-1] }}</span>
+                            <span class="app-path">{{ app }}</span>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+        {% endif %}
+    </div>
+</body>
+</html> 

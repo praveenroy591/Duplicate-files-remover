@@ -1,0 +1,180 @@
+2025-08-06 12:19:56,149 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 12:20:02,379 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 12:20:02,935 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 12:24:26,128 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 12:24:27,573 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 12:24:29,256 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 12:25:51,279 - INFO - Scanning directory: test_demo
+2025-08-06 12:25:51,281 - INFO - Total items found: 20
+2025-08-06 12:25:51,292 - INFO - Loaded categorization rules from config/rules.json
+2025-08-06 12:25:51,293 - INFO - Categorized 20 applications into 6 categories
+2025-08-06 12:26:04,822 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 12:26:08,483 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 12:26:10,028 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 12:26:28,509 - INFO - Scanning directory: test_demo
+2025-08-06 12:26:28,510 - INFO - Total items found: 20
+2025-08-06 12:26:28,515 - INFO - Loaded categorization rules from config/rules.json
+2025-08-06 12:26:28,516 - INFO - Categorized 20 applications into 6 categories
+2025-08-06 12:26:39,104 - INFO - Scanning directory: test_demo
+2025-08-06 12:26:39,105 - INFO - Total items found: 20
+2025-08-06 12:26:39,111 - INFO - Loaded categorization rules from config/rules.json
+2025-08-06 12:26:39,111 - INFO - Categorized 20 applications into 6 categories
+2025-08-06 12:27:29,430 - INFO - Scanning directory: D:\duplicate_app_manager\test_demo
+2025-08-06 12:27:29,431 - INFO - Total items found: 20
+2025-08-06 12:27:29,435 - INFO - Categorized 20 applications into 2 categories
+2025-08-06 12:28:43,394 - INFO - Removed file/folder: D:\duplicate_app_manager\test_demo\another_duplicate.txt
+2025-08-06 12:28:43,394 - INFO - Removed file/folder: D:\duplicate_app_manager\test_demo\duplicate_file2.txt
+2025-08-06 12:28:43,395 - ERROR - Error removing D:\duplicate_app_manager\test_demo\duplicate_folder2: [WinError 145] The directory is not empty: 'D:\\duplicate_app_manager\\test_demo\\duplicate_folder2'
+2025-08-06 12:28:43,395 - INFO - Removed file/folder: D:\duplicate_app_manager\test_demo\duplicate_folder2\test_file.txt
+2025-08-06 12:28:43,396 - INFO - Removed file/folder: D:\duplicate_app_manager\test_demo\Utilities\system_tool.exe
+2025-08-06 12:30:05,058 - INFO - Scanning directory: D:\duplicate_app_manager\test_demo
+2025-08-06 12:30:05,060 - INFO - Total items found: 16
+2025-08-06 12:30:05,063 - INFO - Categorized 16 applications into 2 categories
+2025-08-06 12:32:10,448 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 12:32:10,968 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 12:33:11,061 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 12:34:14,729 - INFO - Scanning directory: D:\duplicate_app_manager\test_demo
+2025-08-06 12:34:14,730 - INFO - Total items found: 16
+2025-08-06 12:34:14,733 - INFO - Categorized 16 applications into 2 categories
+2025-08-06 12:35:38,143 - INFO - Scanning directory: test_demo
+2025-08-06 12:35:38,145 - INFO - Total items found: 20
+2025-08-06 12:35:38,152 - INFO - Loaded categorization rules from config/rules.json
+2025-08-06 12:35:38,153 - INFO - Categorized 20 applications into 6 categories
+2025-08-06 12:36:16,779 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 12:36:17,122 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 12:36:31,625 - INFO - Scanning directory: test_demo
+2025-08-06 12:36:31,627 - INFO - Total items found: 20
+2025-08-06 12:36:31,633 - INFO - Loaded categorization rules from config/rules.json
+2025-08-06 12:36:31,634 - INFO - Categorized 20 applications into 6 categories
+2025-08-06 12:36:40,104 - INFO - Loaded categorization rules from config/rules.json
+2025-08-06 12:36:40,105 - INFO - Scanning directory: test_demo
+2025-08-06 12:36:40,106 - INFO - Total items found: 20
+2025-08-06 12:36:40,106 - INFO - Categorized 20 applications into 6 categories
+2025-08-06 12:37:00,867 - INFO - Scanning directory: D:\duplicate_app_manager\test_demo
+2025-08-06 12:37:00,869 - INFO - Total items found: 20
+2025-08-06 12:37:00,874 - INFO - Categorized 20 applications into 5 categories
+2025-08-06 15:40:00,926 - INFO - Scanning directory: test_demo
+2025-08-06 15:40:00,927 - INFO - Total items found: 20
+2025-08-06 15:40:00,927 - INFO - Starting two-step duplicate detection...
+2025-08-06 15:40:00,930 - INFO - Hash collision detected for hash 7836fb88a00301cf... with 3 files
+2025-08-06 15:40:00,931 - INFO - Hash collision detected for hash 541354168716e0e0... with 2 files
+2025-08-06 15:40:00,931 - INFO - Hash collision detected for hash 15265ed01027cde2... with 2 files
+2025-08-06 15:40:00,932 - INFO - Hash collision detected for hash b7eb99a3bb4e3a1b... with 2 files
+2025-08-06 15:40:00,932 - INFO - Found 4 verified duplicate groups after content verification
+2025-08-06 15:40:00,934 - INFO - Loaded categorization rules from config/rules.json
+2025-08-06 15:40:00,934 - INFO - Categorized 20 applications into 6 categories
+2025-08-06 15:40:41,612 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 15:40:42,110 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 15:41:08,620 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 15:41:12,269 - INFO - Scanning directory: D:\duplicate_app_manager\test_demo
+2025-08-06 15:41:12,271 - INFO - Total items found: 20
+2025-08-06 15:41:12,271 - INFO - Starting two-step duplicate detection...
+2025-08-06 15:41:12,273 - INFO - Hash collision detected for hash 7836fb88a00301cf... with 3 files
+2025-08-06 15:41:12,274 - INFO - Hash collision detected for hash 541354168716e0e0... with 2 files
+2025-08-06 15:41:12,275 - INFO - Hash collision detected for hash 15265ed01027cde2... with 2 files
+2025-08-06 15:41:12,275 - INFO - Hash collision detected for hash b7eb99a3bb4e3a1b... with 2 files
+2025-08-06 15:41:12,275 - INFO - Found 4 verified duplicate groups after content verification
+2025-08-06 15:41:12,275 - INFO - Categorized 20 applications into 5 categories
+2025-08-06 16:16:12,895 - INFO - Scanning directory: test_demo
+2025-08-06 16:16:12,897 - INFO - Total items found: 23
+2025-08-06 16:16:12,898 - INFO - Starting two-step duplicate detection with text content support...
+2025-08-06 16:16:12,904 - INFO - Hash collision detected for hash 7836fb88a00301cf... with 3 files
+2025-08-06 16:16:12,906 - INFO - Hash collision detected for hash ece3fb79bae4f624... with 3 files
+2025-08-06 16:16:12,908 - INFO - Hash collision detected for hash 541354168716e0e0... with 2 files
+2025-08-06 16:16:12,910 - INFO - Hash collision detected for hash 15265ed01027cde2... with 2 files
+2025-08-06 16:16:12,911 - INFO - Hash collision detected for hash b7eb99a3bb4e3a1b... with 2 files
+2025-08-06 16:16:12,913 - INFO - Performing additional text-based duplicate detection...
+2025-08-06 16:16:13,000 - INFO - Found 5 verified duplicate groups after content verification
+2025-08-06 16:16:13,007 - INFO - Loaded categorization rules from config/rules.json
+2025-08-06 16:16:13,007 - INFO - Categorized 23 applications into 6 categories
+2025-08-06 16:19:18,063 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 16:19:18,705 - INFO - Loaded categorization rules from D:\duplicate_app_manager\config\rules.json
+2025-08-06 16:19:26,021 - INFO - Scanning directory: D:\duplicate_app_manager\test_demo
+2025-08-06 16:19:26,023 - INFO - Total items found: 23
+2025-08-06 16:19:26,024 - INFO - Starting two-step duplicate detection with text content support...
+2025-08-06 16:19:26,031 - INFO - Hash collision detected for hash 7836fb88a00301cf... with 3 files
+2025-08-06 16:19:26,032 - INFO - Hash collision detected for hash ece3fb79bae4f624... with 3 files
+2025-08-06 16:19:26,034 - INFO - Hash collision detected for hash 541354168716e0e0... with 2 files
+2025-08-06 16:19:26,035 - INFO - Hash collision detected for hash 15265ed01027cde2... with 2 files
+2025-08-06 16:19:26,036 - INFO - Hash collision detected for hash b7eb99a3bb4e3a1b... with 2 files
+2025-08-06 16:19:26,038 - INFO - Performing additional text-based duplicate detection...
+2025-08-06 16:19:26,044 - INFO - Found 5 verified duplicate groups after content verification
+2025-08-06 16:19:26,045 - INFO - Categorized 23 applications into 5 categories
+2025-11-10 21:46:13,229 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\duplicate_app_manager\config\rules.json
+2025-11-10 21:46:13,715 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\duplicate_app_manager\config\rules.json
+2025-11-10 21:47:14,196 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\duplicate_app_manager\config\rules.json
+2025-11-10 21:47:14,853 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\duplicate_app_manager\config\rules.json
+2025-11-10 21:49:03,761 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\duplicate_app_manager\config\rules.json
+2025-11-10 21:49:04,323 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\duplicate_app_manager\config\rules.json
+2025-11-10 21:51:21,120 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\duplicate_app_manager\config\rules.json
+2025-11-10 21:51:21,865 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\duplicate_app_manager\config\rules.json
+2026-04-16 11:22:33,292 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\duplicate_app_manager\config\rules.json
+2026-04-16 11:22:34,405 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\duplicate_app_manager\config\rules.json
+2026-04-16 11:23:30,707 - INFO - Scanning directory: C:\Users\prave\Desktop\project-duplicate-detector
+2026-04-16 11:23:30,710 - INFO - Total items found: 11
+2026-04-16 11:23:30,711 - INFO - Starting two-step duplicate detection with text content support...
+2026-04-16 11:23:30,927 - INFO - Performing additional text-based duplicate detection...
+2026-04-16 11:23:30,951 - INFO - Found 0 verified duplicate groups after content verification
+2026-04-16 11:23:30,951 - INFO - Categorized 11 applications into 3 categories
+2026-07-01 12:08:53,215 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\duplicate_app_manager\config\rules.json
+2026-07-01 12:08:53,897 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\duplicate_app_manager\config\rules.json
+2026-07-01 12:09:25,708 - INFO - Scanning directory: C:\Users\prave\Desktop\duplicate_app_manager
+2026-07-01 12:09:25,907 - INFO - Total items found: 1565
+2026-07-01 12:09:25,908 - INFO - Starting two-step duplicate detection with text content support...
+2026-07-01 12:10:02,532 - INFO - Hash collision detected for hash 9ee2be423037ac24... with 2 files
+2026-07-01 12:10:02,535 - INFO - Hash collision detected for hash 765607fc3924aca7... with 2 files
+2026-07-01 12:10:02,538 - INFO - Hash collision detected for hash caa14c9bdb151e6e... with 2 files
+2026-07-01 12:10:02,541 - INFO - Hash collision detected for hash 48ab5cf21de7eb31... with 2 files
+2026-07-01 12:10:02,581 - INFO - Hash collision detected for hash fbcaa5fb4f87c962... with 2 files
+2026-07-01 12:10:02,588 - INFO - Hash collision detected for hash 15798c4918b7baa4... with 2 files
+2026-07-01 12:10:02,592 - INFO - Hash collision detected for hash f1877afafde1d8b4... with 3 files
+2026-07-01 12:10:02,598 - INFO - Hash collision detected for hash c998b419deb73d36... with 2 files
+2026-07-01 12:10:02,601 - INFO - Hash collision detected for hash 5f60f73f16f4434f... with 2 files
+2026-07-01 12:10:02,982 - INFO - Hash collision detected for hash e3b0c44298fc1c14... with 33 files
+2026-07-01 12:10:03,042 - INFO - Hash collision detected for hash ceebae7b8927a322... with 10 files
+2026-07-01 12:10:03,065 - INFO - Hash collision detected for hash 1196c6921ec87b83... with 3 files
+2026-07-01 12:10:03,070 - INFO - Hash collision detected for hash 3b49dcee4105eb37... with 2 files
+2026-07-01 12:10:03,075 - INFO - Hash collision detected for hash f0f8f2675695a10a... with 2 files
+2026-07-01 12:10:03,077 - INFO - Hash collision detected for hash 6559c3d00ea35c88... with 3 files
+2026-07-01 12:10:03,190 - INFO - Hash collision detected for hash b80816b0d530b8ac... with 2 files
+2026-07-01 12:10:03,193 - INFO - Hash collision detected for hash bc6d3e442380126d... with 3 files
+2026-07-01 12:10:03,199 - INFO - Hash collision detected for hash e82a000f3216250e... with 2 files
+2026-07-01 12:10:03,206 - INFO - Hash collision detected for hash 63f3cab0bf9cb6d8... with 2 files
+2026-07-01 12:10:03,217 - INFO - Hash collision detected for hash 07ffbd59c7b436c1... with 2 files
+2026-07-01 12:10:03,240 - INFO - Hash collision detected for hash 10e7d9341123d3a6... with 2 files
+2026-07-01 12:10:03,249 - INFO - Hash collision detected for hash fee4dae33ea7cc62... with 2 files
+2026-07-01 12:10:03,261 - INFO - Hash collision detected for hash dc31da18ef31e842... with 2 files
+2026-07-01 12:10:03,281 - INFO - Hash collision detected for hash d6941c9f7ce7d5ef... with 2 files
+2026-07-01 12:10:03,299 - INFO - Hash collision detected for hash 30e7b1f931e6ec6e... with 2 files
+2026-07-01 12:10:03,313 - INFO - Hash collision detected for hash a82cc614fcf963c1... with 2 files
+2026-07-01 12:10:03,327 - INFO - Hash collision detected for hash db8f187046284770... with 2 files
+2026-07-01 12:10:03,336 - INFO - Hash collision detected for hash 7836fb88a00301cf... with 6 files
+2026-07-01 12:10:03,375 - INFO - Hash collision detected for hash 0009a2df040ac2c2... with 2 files
+2026-07-01 12:10:03,383 - INFO - Hash collision detected for hash 9e5125c4c13c0ff2... with 2 files
+2026-07-01 12:10:03,393 - INFO - Hash collision detected for hash ece3fb79bae4f624... with 6 files
+2026-07-01 12:10:03,415 - INFO - Hash collision detected for hash 3d3b61a5b9df4587... with 2 files
+2026-07-01 12:10:03,429 - INFO - Hash collision detected for hash 541354168716e0e0... with 4 files
+2026-07-01 12:10:03,451 - INFO - Hash collision detected for hash 8eb5f3fa89f0b93b... with 2 files
+2026-07-01 12:10:03,472 - INFO - Hash collision detected for hash a38134b2683d6ca1... with 2 files
+2026-07-01 12:10:03,483 - INFO - Hash collision detected for hash ef08cb026d739cf0... with 2 files
+2026-07-01 12:10:03,493 - INFO - Hash collision detected for hash 824a5362b0e1d9e2... with 2 files
+2026-07-01 12:10:03,498 - INFO - Hash collision detected for hash ce197f9907b4678d... with 2 files
+2026-07-01 12:10:03,500 - INFO - Hash collision detected for hash 15265ed01027cde2... with 4 files
+2026-07-01 12:10:03,509 - INFO - Hash collision detected for hash 162240a2e2506a22... with 2 files
+2026-07-01 12:10:03,511 - INFO - Hash collision detected for hash 434863502826b2cd... with 2 files
+2026-07-01 12:10:03,513 - INFO - Hash collision detected for hash 0650ec1ed321056c... with 2 files
+2026-07-01 12:10:03,516 - INFO - Hash collision detected for hash b7eb99a3bb4e3a1b... with 4 files
+2026-07-01 12:10:03,522 - INFO - Hash collision detected for hash a29208632b6ce28a... with 2 files
+2026-07-01 12:10:03,531 - INFO - Performing additional text-based duplicate detection...
+2026-07-01 12:10:06,944 - INFO - Found 41 verified duplicate groups after content verification
+2026-07-01 12:10:06,956 - INFO - Categorized 1565 applications into 5 categories
+2026-07-01 12:10:37,258 - INFO - Scanning directory: C:\Users\prave\Documents\PICTURE
+2026-07-01 12:10:37,260 - INFO - Total items found: 20
+2026-07-01 12:10:37,261 - INFO - Starting two-step duplicate detection with text content support...
+2026-07-01 12:10:38,386 - INFO - Performing additional text-based duplicate detection...
+2026-07-01 12:10:39,041 - INFO - Found 0 verified duplicate groups after content verification
+2026-07-01 12:10:39,042 - INFO - Categorized 20 applications into 1 categories
+2026-09-04 09:46:50,717 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\Projects\duplicate_app_manager\config\rules.json
+2026-09-04 09:46:51,764 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\Projects\duplicate_app_manager\config\rules.json
+2026-09-04 09:47:37,154 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\Projects\duplicate_app_manager\config\rules.json
+2026-09-04 09:47:37,937 - INFO - Loaded categorization rules from C:\Users\prave\Desktop\Projects\duplicate_app_manager\config\rules.json
